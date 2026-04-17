@@ -1,4 +1,4 @@
-# @adekunlebamz/contenthub-sdk
+# @bamzzstudio/contenthub-sdk
 
 Full SDK + React component library for **ContentHub** — a decentralised content platform on Celo & Base.
 
@@ -17,7 +17,7 @@ Live app: **https://contenthubs.vercel.app**
 ## Installation
 
 ```bash
-npm install @adekunlebamz/contenthub-sdk
+npm install @bamzzstudio/contenthub-sdk
 # peer deps
 npm install viem wagmi react react-dom
 ```
@@ -35,7 +35,7 @@ npm install @rainbow-me/rainbowkit
 ### Wagmi config
 
 ```ts
-import { createContentHubWagmiConfig } from '@adekunlebamz/contenthub-sdk/wagmi';
+import { createContentHubWagmiConfig } from '@bamzzstudio/contenthub-sdk/wagmi';
 
 const config = createContentHubWagmiConfig({
   walletConnectProjectId: 'your-project-id',
@@ -45,7 +45,7 @@ const config = createContentHubWagmiConfig({
 ### Contract ABIs + addresses
 
 ```ts
-import { CONTRACTS, COMMUNITY_CONTENT_HUB_ABI, CONTENT_NFT_ABI } from '@adekunlebamz/contenthub-sdk/contracts';
+import { CONTRACTS, COMMUNITY_CONTENT_HUB_ABI, CONTENT_NFT_ABI } from '@bamzzstudio/contenthub-sdk/contracts';
 
 const celoHub = CONTRACTS.celo.communityContentHub;
 // { address: '0x0bac...', abi: [...] }
@@ -62,7 +62,7 @@ import {
   getUSDmBalance,
   sendTokenTransfer,
   USDM_ADDRESS,
-} from '@adekunlebamz/contenthub-sdk/minipay';
+} from '@bamzzstudio/contenthub-sdk/minipay';
 
 if (isMiniPay()) {
   const address = await getMiniPayAddress();
@@ -75,7 +75,7 @@ if (isMiniPay()) {
 ### Divvi referrals
 
 ```ts
-import { getDivviReferralTag, submitDivviReferral } from '@adekunlebamz/contenthub-sdk/divvi';
+import { getDivviReferralTag, submitDivviReferral } from '@bamzzstudio/contenthub-sdk/divvi';
 
 const tag = getDivviReferralTag(userAddress);
 // append tag to transaction calldata
@@ -87,7 +87,7 @@ await submitDivviReferral(txHash, chainId);
 ### Farcaster Mini App
 
 ```tsx
-import { useFarcasterContext } from '@adekunlebamz/contenthub-sdk/farcaster';
+import { useFarcasterContext } from '@bamzzstudio/contenthub-sdk/farcaster';
 
 function App() {
   const { isSDKLoaded, context } = useFarcasterContext();
@@ -98,7 +98,7 @@ function App() {
 ### Navbar component
 
 ```tsx
-import { Navbar } from '@adekunlebamz/contenthub-sdk/components';
+import { Navbar } from '@bamzzstudio/contenthub-sdk/components';
 
 export default function Layout({ children }) {
   return (
@@ -116,7 +116,7 @@ export default function Layout({ children }) {
 
 | Path | Contents |
 |------|----------|
-| `@adekunlebamz/contenthub-sdk` | All exports re-exported |
+| `@bamzzstudio/contenthub-sdk` | All exports re-exported |
 | `.../abi` | `COMMUNITY_CONTENT_HUB_ABI`, `CONTENT_NFT_ABI` |
 | `.../contracts` | `CONTRACTS`, `NETWORK_NAMES`, ABIs |
 | `.../minipay` | MiniPay utils, ERC-20 ABI, token addresses |

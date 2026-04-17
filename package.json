@@ -1,5 +1,5 @@
 {
-  "name": "@adekunlebamz/contenthub-sdk",
+  "name": "@bamzzstudio/contenthub-sdk",
   "version": "1.0.0",
   "description": "Full SDK + React component library for ContentHub — Celo/Base dApp with MiniPay, Farcaster, Divvi referrals, contract ABIs, and wagmi config.",
   "keywords": [
