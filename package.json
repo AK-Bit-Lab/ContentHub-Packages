@@ -1,0 +1,158 @@
+{
+  "name": "@adekunlebamz/contenthub-sdk",
+  "version": "1.0.0",
+  "description": "Full SDK + React component library for ContentHub — Celo/Base dApp with MiniPay, Farcaster, Divvi referrals, contract ABIs, and wagmi config.",
+  "keywords": [
+    "contenthub",
+    "celo",
+    "base",
+    "minipay",
+    "wagmi",
+    "viem",
+    "farcaster",
+    "divvi",
+    "web3",
+    "nft",
+    "ipfs",
+    "react"
+  ],
+  "author": "AdekunleBamz <bams.kunle@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AdekunleBamz/contenthub-sdk.git"
+  },
+  "homepage": "https://contenthubs.vercel.app",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./contracts": {
+      "import": {
+        "types": "./dist/contracts.d.ts",
+        "default": "./dist/contracts.js"
+      },
+      "require": {
+        "types": "./dist/contracts.d.cts",
+        "default": "./dist/contracts.cjs"
+      }
+    },
+    "./minipay": {
+      "import": {
+        "types": "./dist/minipay.d.ts",
+        "default": "./dist/minipay.js"
+      },
+      "require": {
+        "types": "./dist/minipay.d.cts",
+        "default": "./dist/minipay.cjs"
+      }
+    },
+    "./wagmi": {
+      "import": {
+        "types": "./dist/wagmi.d.ts",
+        "default": "./dist/wagmi.js"
+      },
+      "require": {
+        "types": "./dist/wagmi.d.cts",
+        "default": "./dist/wagmi.cjs"
+      }
+    },
+    "./divvi": {
+      "import": {
+        "types": "./dist/divvi.d.ts",
+        "default": "./dist/divvi.js"
+      },
+      "require": {
+        "types": "./dist/divvi.d.cts",
+        "default": "./dist/divvi.cjs"
+      }
+    },
+    "./farcaster": {
+      "import": {
+        "types": "./dist/farcaster.d.ts",
+        "default": "./dist/farcaster.js"
+      },
+      "require": {
+        "types": "./dist/farcaster.d.cts",
+        "default": "./dist/farcaster.cjs"
+      }
+    },
+    "./components": {
+      "import": {
+        "types": "./dist/components/index.d.ts",
+        "default": "./dist/components/index.js"
+      },
+      "require": {
+        "types": "./dist/components/index.d.cts",
+        "default": "./dist/components/index.cjs"
+      }
+    },
+    "./abi": {
+      "import": {
+        "types": "./dist/abi/index.d.ts",
+        "default": "./dist/abi/index.js"
+      },
+      "require": {
+        "types": "./dist/abi/index.d.cts",
+        "default": "./dist/abi/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "build:watch": "tsup --watch",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint src --ext .ts,.tsx",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0",
+    "viem": ">=2.0.0",
+    "wagmi": ">=2.0.0",
+    "@rainbow-me/rainbowkit": ">=2.0.0",
+    "next": ">=13.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": { "optional": false },
+    "react-dom": { "optional": false },
+    "viem": { "optional": false },
+    "wagmi": { "optional": false },
+    "@rainbow-me/rainbowkit": { "optional": true },
+    "next": { "optional": true }
+  },
+  "dependencies": {
+    "@divvi/referral-sdk": "^2.1.0",
+    "@farcaster/miniapp-sdk": "^0.3.0",
+    "wagmi": "^2.12.11",
+    "viem": "^2.21.6"
+  },
+  "devDependencies": {
+    "@rainbow-me/rainbowkit": "^2.1.5",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "@types/node": "^22.7.4",
+    "next": "^14.2.13",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tsup": "^8.3.5",
+    "typescript": "^5.6.3"
+  }
+}
