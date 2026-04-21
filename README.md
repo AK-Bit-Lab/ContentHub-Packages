@@ -10,6 +10,8 @@ Includes:
 - Farcaster Mini App SDK hook
 - `<Navbar />` React component with auto-MiniPay detection
 
+Repository: **https://github.com/AK-Bit-Lab/ContentHub-Packages**
+
 Live app: **https://contenthubs.vercel.app**
 
 ---
@@ -129,4 +131,4 @@ export default function Layout({ children }) {
 
 ## License
 
-MIT © AdekunleBamz
+MIT © AK-Bit-Lab

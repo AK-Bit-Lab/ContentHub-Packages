@@ -1,6 +1,6 @@
 {
   "name": "@bamzzstudio/contenthub-sdk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Full SDK + React component library for ContentHub — Celo/Base dApp with MiniPay, Farcaster, Divvi referrals, contract ABIs, and wagmi config.",
   "keywords": [
     "contenthub",
@@ -16,13 +16,16 @@
     "ipfs",
     "react"
   ],
-  "author": "AdekunleBamz <bams.kunle@gmail.com>",
+  "author": "AK-Bit-Lab",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/AdekunleBamz/contenthub-sdk.git"
+    "url": "https://github.com/AK-Bit-Lab/ContentHub-Packages.git"
   },
-  "homepage": "https://contenthubs.vercel.app",
+  "homepage": "https://github.com/AK-Bit-Lab/ContentHub-Packages",
+  "bugs": {
+    "url": "https://github.com/AK-Bit-Lab/ContentHub-Packages/issues"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
@@ -131,12 +134,24 @@
     "next": ">=13.0.0"
   },
   "peerDependenciesMeta": {
-    "react": { "optional": false },
-    "react-dom": { "optional": false },
-    "viem": { "optional": false },
-    "wagmi": { "optional": false },
-    "@rainbow-me/rainbowkit": { "optional": true },
-    "next": { "optional": true }
+    "react": {
+      "optional": false
+    },
+    "react-dom": {
+      "optional": false
+    },
+    "viem": {
+      "optional": false
+    },
+    "wagmi": {
+      "optional": false
+    },
+    "@rainbow-me/rainbowkit": {
+      "optional": true
+    },
+    "next": {
+      "optional": true
+    }
   },
   "dependencies": {
     "@divvi/referral-sdk": "^2.1.0",
